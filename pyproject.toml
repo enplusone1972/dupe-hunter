@@ -1,0 +1,11 @@
+[project]
+name = 'dupe-hunter'
+version = '0.1.0'
+description = 'Find duplicate files by size and SHA-256 hash.'
+readme = 'README.md'
+requires-python = '>=3.10'
+authors = [{ name = 'Hannah Hayes' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+dedupe = 'dedupe:main'
